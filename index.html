@@ -182,7 +182,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
       <p class="mono">Polytech Marseille · Microélectronique et Télécommunications</p>
       <h1>Salim Ahmed Mourad</h1>
       <p class="role">Microélectronique, télécommunications et systèmes embarqués</p>
-      <p class="lead">Du transistor au système : je conçois des circuits analogiques et numériques, je caractérise des dispositifs radiofréquences et j’automatise les mesures en Python.</p>
+      <p class="lead">Du transistor au système : je conçois des circuits analogiques et numériques, je mesure et qualifie des systèmes radiofréquence et CEM, et j’automatise les bancs de test en Python.</p>
       <div class="status">
         <span class="chip live">Disponible immédiatement</span>
         <span class="chip">Mobile dans toute la France</span>
@@ -201,7 +201,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
           <div class="top"><span class="num">01</span><span class="mono">Stage de fin d’études</span></div>
           <h3>Pré-certification CE et FCC d’un drone</h3>
           <p>Essais CEM et mesures radio avant le passage en laboratoire accrédité.</p>
-          <div class="figure">CEM + Radio<small>conformes, 1 mesure à confirmer</small></div>
+          <div class="figure">CEM + Radio<small>conformes</small></div>
           <span class="more">Voir le projet →</span>
         </a>
         <a class="card" href="#prct">
@@ -294,37 +294,39 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
     <div class="body">
       <div>
         <div class="block"><h2>Contexte</h2><p>Un drone doit obtenir le marquage CE et la certification FCC avant d’être vendu. Les essais en laboratoire accrédité coûtent cher : on vérifie donc en interne que le produit est conforme avant d’y aller.</p></div>
-        <div class="block"><h2>Ce que j’ai fait</h2><ul>
+        <div class="block"><h2>Réalisations</h2><ul>
           <li>Essais CEM en chambre semi-anéchoïque : émissions rayonnées (EN 55032), décharges électrostatiques (EN 61000-4-2), immunité aux champs rayonnés (EN 61000-4-3)</li>
           <li>Mesures radio conduites sur les 4 ports Wi-Fi du drone : puissance de sortie, densité spectrale de puissance, largeur de bande occupée, émissions hors bande et parasites</li>
           <li>Application des normes CE (EN 300 328, EN 301 893, EN 300 440) et FCC (Part 15, ANSI C63.10)</li>
           <li>Analyse des résultats et des points de vigilance avant certification</li>
         </ul></div>
-        <div class="block"><h2>Résultat</h2><div class="result"><span class="pill">CEM conforme</span><span class="pill">Radio conforme</span><span class="pill warn">1 mesure à confirmer</span></div></div>
-        <div class="block"><h2>Outils</h2><p>Analyseur de spectre, récepteur de mesure CEM, analyseur de réseau (VNA), générateur de signal, amplificateur de puissance, coupleur, sonde de puissance, sonde de champ, logiciel BAT-EMC.</p></div>
+        <div class="block"><h2>Résultat</h2><div class="result"><span class="pill">CEM conforme</span><span class="pill">Radio conforme</span></div></div>
+        <div class="block"><h2>Outils</h2><p>Analyseur de spectre, récepteur de mesure CEM, analyseur de réseau (VNA), générateur de signal, amplificateur de puissance, coupleur, sonde de puissance, sonde de champ, pistolet ESD, logiciel BAT-EMC.</p></div>
       </div>
       <figure class="fig">
-        <svg viewBox="0 0 420 250" role="img" aria-label="Schéma : drone à 3 mètres d’une antenne dans une chambre semi-anéchoïque, reliée à un récepteur et à un logiciel">
+        <svg viewBox="0 0 420 250" role="img" aria-label="Schéma : drone à 3 mètres d’une antenne placée à la même hauteur dans une chambre semi-anéchoïque, reliée à un récepteur et à un logiciel">
           <rect x="10" y="10" width="270" height="200" rx="6" fill="none" stroke="var(--line)" stroke-width="2"/>
           <path fill="var(--line)" d="M14 14 l10 14 l10 -14 l10 14 l10 -14 l10 14 l10 -14 l10 14 l10 -14 l10 14 l10 -14 l10 14 l10 -14 l10 14 l10 -14 l10 14 l10 -14 l10 14 l10 -14 l10 14 l10 -14 l10 14 l10 -14 l10 14 l10 -14 l10 14 l12 -14 Z"/>
           <line x1="10" y1="210" x2="280" y2="210" stroke="var(--ink)" stroke-width="3"/>
           <rect x="40" y="150" width="60" height="40" rx="4" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
           <text x="70" y="174" text-anchor="middle">drone</text>
           <line x1="70" y1="190" x2="70" y2="210" stroke="var(--ink)"/>
-          <path d="M220 110 l22 -18 l0 36 Z" fill="none" stroke="var(--accent)" stroke-width="2"/>
-          <line x1="232" y1="128" x2="232" y2="210" stroke="var(--ink)"/>
-          <path d="M110 165 q50 -50 100 -55" fill="none" stroke="var(--accent)" stroke-dasharray="4 4"/>
+          <path d="M220 170 l22 -18 l0 36 Z" fill="none" stroke="var(--accent)" stroke-width="2"/>
+          <line x1="232" y1="179" x2="232" y2="210" stroke="var(--ink)"/>
+          <path d="M104 170 L216 170" fill="none" stroke="var(--accent)" stroke-dasharray="4 4"/>
+          <line x1="242" y1="170" x2="280" y2="170" stroke="var(--ink)"/>
           <line x1="100" y1="228" x2="220" y2="228" stroke="var(--muted)"/>
           <text x="160" y="243" text-anchor="middle" class="m">3 m</text>
-          <line x1="280" y1="110" x2="320" y2="110" stroke="var(--ink)"/>
-          <rect x="320" y="90" width="90" height="40" rx="4" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
-          <text x="365" y="114" text-anchor="middle">Récepteur</text>
-          <line x1="365" y1="130" x2="365" y2="160" stroke="var(--ink)"/>
-          <rect x="320" y="160" width="90" height="40" rx="4" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
-          <text x="365" y="184" text-anchor="middle">BAT-EMC</text>
+          <line x1="280" y1="170" x2="320" y2="170" stroke="var(--ink)"/>
+          <rect x="320" y="150" width="90" height="40" rx="4" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
+          <text x="365" y="174" text-anchor="middle">Récepteur</text>
+          <line x1="365" y1="120" x2="365" y2="150" stroke="var(--ink)"/>
+          <rect x="320" y="80" width="90" height="40" rx="4" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
+          <text x="365" y="104" text-anchor="middle">BAT-EMC</text>
           <text x="145" y="44" text-anchor="middle" class="m">chambre semi-anéchoïque</text>
+          <text x="160" y="160" text-anchor="middle" class="m">même hauteur</text>
         </svg>
-        <figcaption>Principe de l’essai d’émissions rayonnées, de 30 MHz à 6 GHz.</figcaption>
+        <figcaption>Principe de l’essai d’émissions rayonnées, de 30 MHz à 6 GHz : le drone et l’antenne sont à la même hauteur.</figcaption>
       </figure>
     </div>
     <nav class="pager" aria-label="Projets voisins"><a class="next" href="#prct"><span>Projet suivant</span><b>Outil d’automatisation des tests radio →</b></a></nav>
@@ -344,10 +346,10 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
   <div class="wrap">
     <div class="body">
       <div>
-        <div class="block"><h2>Problème</h2><p>Une campagne de tests radio représente plusieurs centaines de mesures. L’outil existant comptait plus de 20 fichiers recopiés, un par test et par norme, et des imports circulaires qui provoquaient des erreurs au lancement.</p></div>
-        <div class="block"><h2>Ce que j’ai fait</h2><ul>
+        <div class="block"><h2>Problème</h2><p>Une campagne de tests radio représente plusieurs centaines de mesures, à lancer, contrôler et consigner pour chaque norme. Il fallait un outil fiable, rapide à lancer et facile à faire évoluer quand un test ou une norme change.</p></div>
+        <div class="block"><h2>Réalisations</h2><ul>
           <li>Réécriture en programmation objet : une classe mère commune, une classe fille par test</li>
-          <li>Organisation en architecture MVC, avec des dépendances à sens unique</li>
+          <li>Organisation en architecture MVC, avec des dépendances à sens unique, sans imports circulaires</li>
           <li>Pilotage du drone par ADB et des instruments de mesure par SCPI / VISA</li>
           <li>Génération automatique des rapports Excel, avec une capture d’écran par mesure</li>
         </ul></div>
@@ -390,13 +392,13 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
     <div class="body">
       <div>
         <div class="block"><h2>Objectif</h2><p>Suivre toute la chaîne d’un projet d’IA embarquée : entraîner un réseau de neurones sur PC, puis le faire tourner en temps réel sur une carte, sur un flux vidéo réel.</p></div>
-        <div class="block"><h2>Ce que j’ai fait</h2><ul>
+        <div class="block"><h2>Réalisations</h2><ul>
           <li>Réseau convolutif à 3 blocs entraîné sur CIFAR-10, une base de 10 classes d’images</li>
           <li>Conversion en TensorFlow Lite et quantification en FP16 puis en INT8</li>
           <li>Comparaison de la précision, de la taille et de la vitesse de chaque version</li>
           <li>Déploiement sur le NPU de la carte Debix et classification en direct du flux caméra d’un téléphone</li>
         </ul></div>
-        <div class="block"><h2>Résultats</h2><div class="result"><span class="pill">86 % de précision</span><span class="pill">modèle 4 × plus léger</span><span class="pill">4K à 30 i/s sur NPU</span></div>
+        <div class="block"><h2>Résultats</h2><div class="result"><span class="pill">86 % de précision</span><span class="pill">modèle 4 × plus léger</span><span class="pill">Vidéo 4K en temps réel (30 images/s)</span></div>
           <p style="margin-top:10px">Sur un flux 4K, le processeur seul tombe à 7,4 images par seconde ; le NPU suit le flux à 30 images par seconde.</p></div>
         <div class="block"><h2>Ce que j’en retiens</h2><p>Un accélérateur matériel change tout pour l’inférence embarquée : plus rapide, et il libère le processeur.</p></div>
       </div>
@@ -431,7 +433,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
     <div class="body">
       <div>
         <div class="block"><h2>Cahier des charges</h2><p>Un filtre de Tchebychev passe-bande de 0,5 à 1,5 GHz, avec au plus 1 dB d’ondulation dans la bande et au moins 40 dB d’atténuation en dehors.</p></div>
-        <div class="block"><h2>Ce que j’ai fait</h2><ul>
+        <div class="block"><h2>Réalisations</h2><ul>
           <li>Synthèse théorique d’un filtre d’ordre 3 et calcul des composants</li>
           <li>Passage aux lignes microruban, avec une capacité interdigitée pour la capacité série</li>
           <li>Simulation électromagnétique sous Momentum, puis fabrication du circuit</li>
@@ -472,13 +474,13 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
     <div class="body">
       <div>
         <div class="block"><h2>Principe</h2><p>Une machine déterministe ne sait pas produire de hasard. On l’extrait donc d’un phénomène physique : le bruit thermique fait légèrement varier la période d’un oscillateur en anneau (le jitter). En combinant trois oscillateurs indépendants avec une porte XOR, on obtient des bits imprévisibles.</p></div>
-        <div class="block"><h2>Ce que j’ai fait</h2><ul>
+        <div class="block"><h2>Réalisations</h2><ul>
           <li>Conception et simulation sous Cadence de l’oscillateur, d’une XOR à 3 entrées et d’un registre de récolte de 16 bits</li>
           <li>Layout et vérifications DRC / LVS de l’oscillateur</li>
           <li>Prototype en composants discrets sur plaque d’essai</li>
           <li>Acquisition du flux par microcontrôleur PIC18 et codage des tests statistiques de la norme AIS31</li>
         </ul></div>
-        <div class="block"><h2>Résultat</h2><div class="result"><span class="pill">flux aléatoire obtenu</span><span class="pill warn">bascule de sortie à stabiliser</span></div></div>
+        <div class="block"><h2>Résultat</h2><div class="result"><span class="pill">flux aléatoire obtenu</span></div></div>
       </div>
       <figure class="fig">
         <svg viewBox="0 0 420 230" role="img" aria-label="Chaîne du générateur : trois oscillateurs en anneau vers une porte XOR, un registre 16 bits, un PIC18 et les tests AIS31">
@@ -495,9 +497,10 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
           <rect x="302" y="78" width="54" height="38" rx="5" fill="none" stroke="var(--ink)" stroke-width="1.3"/><text x="329" y="101" text-anchor="middle">PIC18</text>
           <line x1="356" y1="97" x2="370" y2="97" stroke="var(--ink)" marker-end="url(#ar2)"/>
           <rect x="372" y="70" width="44" height="54" rx="5" fill="none" stroke="var(--ok)" stroke-width="1.6"/><text x="394" y="93" text-anchor="middle" style="fill:var(--ok)">AIS31</text><text x="394" y="107" text-anchor="middle" style="fill:var(--ok)">T0–T8</text>
-          <path d="M20 200 h18 v-14 h18 v14 h18 v-14 h16 v14 h20 v-14 h18 v14" fill="none" stroke="var(--muted)"/>
-          <path d="M150 200 h18 v-14 h21 v14 h15 v-14 h19 v14 h17 v-14 h18 v14" fill="none" stroke="var(--accent)"/>
-          <text x="74" y="222" text-anchor="middle" class="m">période idéale</text><text x="212" y="222" text-anchor="middle" class="m">avec jitter</text>
+          <g opacity="0.8"><line x1="117" y1="166" x2="117" y2="222" stroke="var(--muted)" stroke-width="0.6" stroke-dasharray="2 3"/><line x1="142" y1="166" x2="142" y2="222" stroke="var(--muted)" stroke-width="0.6" stroke-dasharray="2 3"/><line x1="167" y1="166" x2="167" y2="222" stroke="var(--muted)" stroke-width="0.6" stroke-dasharray="2 3"/><line x1="192" y1="166" x2="192" y2="222" stroke="var(--muted)" stroke-width="0.6" stroke-dasharray="2 3"/><line x1="217" y1="166" x2="217" y2="222" stroke="var(--muted)" stroke-width="0.6" stroke-dasharray="2 3"/><line x1="242" y1="166" x2="242" y2="222" stroke="var(--muted)" stroke-width="0.6" stroke-dasharray="2 3"/><line x1="267" y1="166" x2="267" y2="222" stroke="var(--muted)" stroke-width="0.6" stroke-dasharray="2 3"/><line x1="292" y1="166" x2="292" y2="222" stroke="var(--muted)" stroke-width="0.6" stroke-dasharray="2 3"/><line x1="317" y1="166" x2="317" y2="222" stroke="var(--muted)" stroke-width="0.6" stroke-dasharray="2 3"/><line x1="342" y1="166" x2="342" y2="222" stroke="var(--muted)" stroke-width="0.6" stroke-dasharray="2 3"/><line x1="367" y1="166" x2="367" y2="222" stroke="var(--muted)" stroke-width="0.6" stroke-dasharray="2 3"/></g>
+          <path d="M82 186 H92 V172 H117 V186 H142 V172 H167 V186 H192 V172 H217 V186 H242 V172 H267 V186 H292 V172 H317 V186 H342 V172 H367 V186 H392" fill="none" stroke="var(--muted)" stroke-width="1.4"/>
+          <path d="M82 216 H92 V202 H120 V216 H143 V202 H173 V216 H196 V202 H226 V216 H249 V202 H278 V216 H300 V202 H330 V216 H352 V202 H381 V216 H392" fill="none" stroke="var(--accent)" stroke-width="1.6"/>
+          <text x="4" y="183" class="m">idéale</text><text x="4" y="213" class="m" style="fill:var(--accent)">avec jitter</text>
         </svg>
         <figcaption>Trois oscillateurs en anneau, une XOR, puis la récolte et les tests statistiques.</figcaption>
       </figure>
@@ -513,35 +516,35 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
       <a class="back" href="#projets">← Tous les projets</a>
     <p class="mono">06 · Projet de conception numérique · Polytech Marseille</p>
     <h1>Microprocesseur RISC 8 bits, du VHDL au circuit</h1>
-    <div class="tags"><span class="tag">VHDL</span><span class="tag">ModelSim</span><span class="tag">Synthèse logique</span><span class="tag">Placement-routage</span><span class="tag">Flot ASIC</span></div>
+    <div class="tags"><span class="tag">VHDL</span><span class="tag">ModelSim</span><span class="tag">Synopsys Design Compiler</span><span class="tag">Cadence Encounter</span><span class="tag">CMOS 0,35 µm</span></div>
     </div>
   </div>
   <div class="wrap">
     <div class="body">
       <div>
         <div class="block"><h2>Objectif</h2><p>Concevoir un processeur 8 bits et le mener jusqu’au dessin d’un circuit intégré, en suivant le flot de conception utilisé dans l’industrie.</p></div>
-        <div class="block"><h2>Ce que j’ai fait</h2><ul>
+        <div class="block"><h2>Réalisations</h2><ul>
           <li>Architecture : chemin de données décrit de façon structurelle, unité de contrôle et micro-instructions</li>
-          <li>Simulation comportementale et validation sur banc de test</li>
-          <li>Synthèse en portes logiques à partir d’une bibliothèque de cellules standard</li>
-          <li>Placement et routage du circuit</li>
+          <li>Simulation comportementale et validation sur banc de test sous ModelSim</li>
+          <li>Synthèse logique sous Synopsys Design Compiler, avec la bibliothèque de cellules standard CORELIB en technologie CMOS 0,35 µm</li>
+          <li>Placement et routage du circuit sous Cadence Encounter</li>
         </ul></div>
-        <div class="block"><h2>Résultat</h2><p>Un processeur fonctionnel en simulation, synthétisé et placé-routé.</p></div>
+        <div class="block"><h2>Résultat</h2><p>Un processeur fonctionnel en simulation, synthétisé et placé-routé en technologie CMOS 0,35 µm.</p></div>
       </div>
       <figure class="fig">
         <svg viewBox="0 0 420 230" role="img" aria-label="Flot de conception : VHDL, simulation, synthèse, placement-routage, circuit vérifié">
           <defs><marker id="ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="var(--accent)"/></marker></defs>
           <rect x="10" y="20" width="180" height="40" rx="6" fill="none" stroke="var(--ink)" stroke-width="1.3"/><text x="24" y="44" class="b">1</text><text x="44" y="44">Code VHDL (RTL)</text>
-          <rect x="10" y="80" width="180" height="40" rx="6" fill="none" stroke="var(--ink)" stroke-width="1.3"/><text x="24" y="104" class="b">2</text><text x="44" y="104">Simulation</text>
-          <rect x="10" y="140" width="180" height="40" rx="6" fill="none" stroke="var(--ink)" stroke-width="1.3"/><text x="24" y="164" class="b">3</text><text x="44" y="164">Synthèse logique</text>
-          <rect x="230" y="140" width="180" height="40" rx="6" fill="none" stroke="var(--ink)" stroke-width="1.3"/><text x="244" y="164" class="b">4</text><text x="264" y="164">Placement-routage</text>
-          <rect x="230" y="80" width="180" height="40" rx="6" fill="var(--accent)" opacity=".12"/><rect x="230" y="80" width="180" height="40" rx="6" fill="none" stroke="var(--accent)" stroke-width="1.3"/><text x="244" y="104" class="b">5</text><text x="264" y="104">Circuit vérifié</text>
+          <rect x="10" y="80" width="180" height="40" rx="6" fill="none" stroke="var(--ink)" stroke-width="1.3"/><text x="24" y="104" class="b">2</text><text x="44" y="98">Simulation</text><text x="44" y="113" class="m">ModelSim</text>
+          <rect x="10" y="140" width="180" height="40" rx="6" fill="none" stroke="var(--ink)" stroke-width="1.3"/><text x="24" y="164" class="b">3</text><text x="44" y="158">Synthèse logique</text><text x="44" y="173" class="m">Design Compiler</text>
+          <rect x="230" y="140" width="180" height="40" rx="6" fill="none" stroke="var(--ink)" stroke-width="1.3"/><text x="244" y="164" class="b">4</text><text x="264" y="158">Placement-routage</text><text x="264" y="173" class="m">Cadence Encounter</text>
+          <rect x="230" y="80" width="180" height="40" rx="6" fill="var(--accent)" opacity=".12"/><rect x="230" y="80" width="180" height="40" rx="6" fill="none" stroke="var(--accent)" stroke-width="1.3"/><text x="244" y="104" class="b">5</text><text x="264" y="98">Circuit vérifié</text><text x="264" y="113" class="m">CMOS 0,35 µm</text>
           <line x1="100" y1="60" x2="100" y2="78" stroke="var(--accent)" stroke-width="2" marker-end="url(#ar3)"/>
           <line x1="100" y1="120" x2="100" y2="138" stroke="var(--accent)" stroke-width="2" marker-end="url(#ar3)"/>
           <line x1="190" y1="160" x2="228" y2="160" stroke="var(--accent)" stroke-width="2" marker-end="url(#ar3)"/>
           <line x1="320" y1="140" x2="320" y2="122" stroke="var(--accent)" stroke-width="2" marker-end="url(#ar3)"/>
           <g fill="none" stroke="var(--muted)"><rect x="246" y="22" width="148" height="44" rx="2"/><path d="M254 30 h20 v10 h-20z M280 30 h28 v10 h-28z M314 30 h18 v10 h-18z M338 30 h48 v10 h-48z M254 48 h34 v10 h-34z M294 48 h22 v10 h-22z M322 48 h30 v10 h-30z M358 48 h28 v10 h-28z"/></g>
-          <text x="320" y="214" text-anchor="middle" class="m">cellules standard</text>
+          <text x="320" y="214" text-anchor="middle" class="m">cellules standard CORELIB</text>
         </svg>
         <figcaption>Le flot ASIC, de la description matérielle au circuit.</figcaption>
       </figure>
@@ -564,7 +567,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
     <div class="body">
       <div>
         <div class="block"><h2>Cahier des charges</h2><p>Mesurer le déphasage entre deux signaux de ± 15 V, de 100 Hz à 100 kHz, avec une sensibilité de 10 mV par degré. Un module d’amplitude donne la valeur du déphasage ; un module de signe indique, par une LED, si le signal est en avance ou en retard.</p></div>
-        <div class="block"><h2>Ce que j’ai fait</h2><ul>
+        <div class="block"><h2>Réalisations</h2><ul>
           <li>Simulation de chaque bloc sous LTSpice avant le montage</li>
           <li>Module d’amplitude : comparateurs pour passer en signaux carrés, soustracteur, redresseur et potentiomètre d’étalonnage</li>
           <li>Modules de test : déphaseurs (filtres passe-tout), inverseur pour 180°, dérivateur pour 90°, pont de Wien (f₀ = 1 591 Hz)</li>
